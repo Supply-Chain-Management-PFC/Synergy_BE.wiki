@@ -1,1 +1,1 @@
-Welcome to the SCM_BE wiki!
+Supply Chain Management 위키
